@@ -315,5 +315,16 @@
 <footer><a class="brand" href="#home">LOMA<span>®</span></a><span>RODRIGO LOMA BARRADO · PORTFOLIO 2026</span><a href="#home">VOLVER ARRIBA ↑</a></footer>
 
 <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Cerrar">×</button><img src="" alt=""></div>
+  <script>
+document.querySelectorAll('img, a, button').forEach(element => {
+  ['src', 'href', 'data-full'].forEach(attribute => {
+    const path = element.getAttribute(attribute);
+
+    if (path && path.startsWith('assets/PORTFOLIO_WEB/')) {
+      element.setAttribute(attribute, path.split('/').pop());
+    }
+  });
+});
+</script>
 <script src="script.js"></script>
 </body></html>
